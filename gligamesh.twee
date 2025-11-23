@@ -1,0 +1,346 @@
+:: StoryTitle
+gligamesh
+
+
+:: StoryData
+{
+  "ifid": "9B8C0CFF-DC36-4760-ADB7-AAC3BCF5AD6B",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Play again",
+  "zoom": 1
+}
+
+
+:: City of Fortitude#1 {"position":"800,1300","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] poured all his longing for immortality into brick and stone. He led his people to work day and night, fortifying Uruk's walls, expanding its temples, and constructing irrigation systems.
+
+[[City of Fortitude#2]] 
+
+
+:: City of Fortitude#2 {"position":"800,1400","size":"100,100"}
+However, his grand design alarmed the gods.(text-colour:red)[ Ishtar], the Goddess of Love and War, descended upon the walls with a cold smile. She was interested in this mortal attempt at 'pseudo-eternity'.
+
+[[City of Fortitude#3]] 
+
+
+:: City of Fortitude#3 {"position":"800,1500","size":"100,100"}
+(text-colour:red)[Ishtar] offered (text-colour:yellow)[Gilgamesh ]a covenant, she would grant Uruk divine protection, making its walls impervious and enduring for a thousand years. In exchange, (text-colour:yellow)[Gilgamesh] must once again become her hero and subservient to her will.
+
+[[City of Fortitude#4]] 
+
+
+:: City of Fortitude#4 {"position":"800,1600","size":"100,100"}
+Gilgamesh must choose between the purity of mortal achievement and the everlasting patronage of a goddess:
+
+''To firmly reject the Goddess's intervention, trusting only mortal strength''
+[[Mortal Immortality#1]]
+
+''To forge a covenant with the Goddess, exchanging her power for Uruk's thousand-year immortality''
+[[The Divine Compact#1]]
+
+
+:: City of Merriment#1 {"position":"275,1225","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] summoned Uruk's finest musicians and cooks. He decreed that from this day forward, Uruk would become the City of Merriment, to delight in mortal life.
+
+[[City of Merriment#2]] 
+
+
+:: City of Merriment#2 {"position":"275,1325","size":"100,100"}
+He feasted night and day, adhering to every counsel of (text-colour:magenta)[Siduri]. He embraced his queen and enjoyed the joys of family, forgetting the distant wilderness and the shadow of death.
+
+[[City of Merriment#3]] 
+
+
+:: City of Merriment#3 {"position":"275,1425","size":"100,100"}
+However, while the King indulged in wine and ease, an envoy from the neighboring state arrived at Uruk's gates. They saw the monarch immersed in pleasure. The envoy demanded (text-colour:yellow)[Gilgamesh] pay a yearly tribute of great amounts of bronze and grain, or face war.
+
+[[City of Merriment#4]] 
+
+
+:: City of Merriment#4 {"position":"275,1525","size":"100,100"}
+The awakened (text-colour:yellow)[Gilgamesh], though his body was soft, still had the blood of the gods in his veins. He must choose between the humiliation and brief peace of his kingdom and the rekindling of the war flame.
+
+''To yield to the demands of the neighbor'' [[King of Tribute#1]]
+
+''To furiously reject the envoy and march to war''[[The Final War Song#1]]
+
+
+:: King of Tribute#1 {"position":"400,1375","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] let out a weary sigh. He who had crossed the Waters of Death only to escape mortal fate now had to yield to the petty humiliation of mortal politics.
+
+[[King of Tribute#2]] 
+
+
+:: King of Tribute#2 {"position":"400,1475","size":"100,100"}
+He addressed the envoy: “Go. Tell your King that Uruk is weary of war. The tribute shall be paid when due.”
+
+[[King of Tribute#3]] 
+
+
+:: King of Tribute#3 {"position":"400,1575","size":"100,100"}
+He secured peace but lost the last vestiges of the people's awe. Uruk continued its revelry, yet the laughter carried a bitter undertone, a whisper of subjugation.
+
+[[King of Tribute#4]] 
+
+
+:: King of Tribute#4 {"position":"400,1675","size":"100,100"}
+(text-colour:yellow)[Gilgamesh ]lived out the length of a mortal man, his belly filled with good things, his body anointed with fine oil. He achieved everything (text-colour:magenta)[Siduri] had promised.
+
+[[King of Tribute#5]] 
+
+
+:: King of Tribute#5 {"position":"400,1775","size":"100,100"}
+But when he finally lay down to rejoin the clay, the people remembered not any walls he built, but the wagons of grain leaving Uruk each year. He became a ''humiliated, ordinary King'', his name spoken, but stripped of epic glory.
+
+THE END
+
+[[Play again]] 
+
+
+:: Listen to Siduri#1 {"position":"150,775","size":"100,100"}
+
+(text-colour:yellow)[Gilgamesh ]fell silent. He saw his own face, twisted by fear, and recalled (text-colour:grey)[Enkidu]'s form dissolving into the soil. He finally dropped the hides he wore, no longer clinging to the secret perpetually held by the gods.
+
+[[Listen to Siduri#2]] 
+
+
+:: Listen to Siduri#2 {"position":"150,875","size":"100,100"}
+'Tavern-keeper,' he murmured, 'Your counsel is like a timely rain, extinguishing the feverish fire in my heart.' He was no longer the willful tyrant, but a ''mortal ''who accepted the limits of humanity.
+
+[[Listen to Siduri#3]] 
+
+
+:: Listen to Siduri#3 {"position":"150,975","size":"100,100"}
+
+He began the journey home. His heart no longer craved eternal life. Standing before Uruk’s colossal walls, he grasped(text-colour:magenta)[ Siduri]'s words. Eternity was not in life, but in the deeds of mortals within their finite time.
+
+[[Listen to Siduri#4]] 
+
+
+:: Listen to Siduri#4 {"position":"150,1075","size":"100,100"}
+Now, he must choose how to channel his hunger for immortality into the destiny of a mortal man:
+
+''To indulge in present pleasures, spending his remaining days in feasting''
+[[City of Merriment#1]]
+
+
+''To convert the longing for immortality into the pursuit of grand civic engineering''
+[[City of Fortitude#1]]
+
+
+:: Mortal Immortality#1 {"position":"600,1500","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] laughed and rejected(text-colour:red)[ Ishtar]. He had been a puppet of the gods and had witnessed their contempt for mortals. He was determined that Uruk should achieve immortality on a mortal foundation through mortal hands.
+
+[[Mortal Immortality#2]] 
+
+
+:: Mortal Immortality#2 {"position":"600,1600","size":"100,100"}
+'My walls are built for my people, not for your glory,' he stated calmly. The Goddess was enraged by his mortal will, but she could not destroy a mortal who rejected her favor. She departed in ''anger''.
+
+[[Mortal Immortality#3]] 
+
+
+:: Mortal Immortality#3 {"position":"600,1700","size":"100,100"}
+(text-colour:yellow)[Gilgamesh ]continued his rule. He did not gain a thousand years of patronage, but his deeds were rooted in the earth. His life would eventually fade, but Uruk achieved unprecedented prosperity and fortitude under his hand.
+
+[[Mortal Immortality#4]] 
+
+
+:: Mortal Immortality#4 {"position":"600,1800","size":"100,100"}
+When (text-colour:yellow)[Gilgamesh] finally died, his name was carved into the walls he built with his own hands. His people remembered how he rejected the temptation of the gods, trusting only in human strength. He transcended death through ''pure mortal achievement'', and his immortality echoed eternally within the magnificent city he left behind.
+
+THE END
+
+[[Play again]] 
+
+
+:: Play again {"position":"200,400","size":"100,100"}
+Driven by a frantic pursuit of eternity,(text-colour:yellow)[ Gligamesh ]embarked on a desolate quest, heading west to the edge of the world.
+
+[[Siduri's Counsel#1]] 
+
+
+:: Prudent King#1 {"position":"600,400","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] maintained vigilance over the (text-colour:#2ac66d)[plant]. Instead of leaving it on the shore, he bound it to his wrist with strong twine, carrying it with him into the cold river water.
+
+[[Prudent King#2]] 
+
+
+:: Prudent King#2 {"position":"600,300","size":"100,100"}
+The (text-colour:#2ac66d)[plant]'s sweet smell attracted creatures from the water, but they ''could not'' approach the King. (text-colour:yellow)[Gilgamesh] completed his bath, the (text-colour:#2ac66d)[plant] held firmly in his hand.
+
+[[Prudent King#3]] 
+
+
+:: Prudent King#3 {"position":"600,200","size":"100,100"}
+He returned to Uruk without further misfortune. He presented the (text-colour:#2ac66d)[plant]. The olders consumed the (text-colour:#2ac66d)[plant] in a ritual and demonstrated their renewed youth and vigor before the people. 
+
+[[Prudent King#4]] 
+
+
+:: Prudent King#4 {"position":"600,100","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] did not consume the eternity for himself alone. He accepted his mortal fate but chose to use his power to secure a brief, ''time-defying blessing'' for his people. With an act of selflessness, he found a glory more enduring than eternal life. Though he ultimately returned to the clay, the people of Uruk held grand festivals every year, celebrating the ''prudent, selfless King who brought blessings to mortals''.
+
+''THE END''
+
+[[Play again]] 
+
+
+:: Seeking Uta-napishti#1 {"position":"475,800","size":"100,100"}
+
+(text-colour:yellow)[Gilgamesh] rejected (text-colour:magenta)[Siduri]’s counsel, his thirst for eternity cannot be controlled. He found the ferryman (text-colour:lime)[Urshanabi], crossed the Waters of Death, and finally met the flood hero (text-colour:blue)[Uta-napishti].
+
+[[Seeking Uta-napishti#2]] 
+
+
+:: Seeking Uta-napishti#2 {"position":"475,700","size":"100,100"}
+He heard the tale of the Great Flood and was granted the (text-colour:#2ac66d)['How-the-Old-Man-Once-Again-Becomes-a-Young-Man' plant]. He carefully bound it to his feet and carried the promise he made to the elders of Uruk, and set forth on the long return journey.
+
+[[Seeking Uta-napishti#3]] 
+
+
+:: Seeking Uta-napishti#3 {"position":"475,600","size":"100,100"}
+On his way back, by a well of cool water, Gilgamesh felt exhausted. Wishing to cleanse the filth of the Waters of Death and the dust of the journey, he decided to enter the water to bathe, leaving the (text-colour:#2ac66d)[plant] of eternity on the shore.
+
+[[Seeking Uta-napishti#4]] 
+
+
+:: Seeking Uta-napishti#4 {"position":"475,500","size":"100,100"}
+Just as he washed the filth from his body and surrendered to relaxation, a choice appeared in his mind:
+
+''Taking plants into the bath water, as a precaution''  [[Prudent King#1]]
+
+''Trust in fate, and place the plants upon the stones by the shore.'' [[The Epic's End#1]]
+
+
+:: Siduri's Counsel#1 {"position":"350,400","size":"100,100"}
+
+(text-colour:yellow)[Gilgamesh], his body clad in broken animal skins, stood before (text-colour:magenta)[Siduri]. He had crossed the vast oceans and traversed the dangerous waters of darkness, his soul heavy with the loss of his friend (text-colour:grey)[Enkidu]. Her tavern stood alone at the very edge of human civilization.
+
+[[Siduri's Counsel#2]] 
+
+
+:: Siduri's Counsel#2 {"position":"350,500","size":"100,100"}
+
+Facing the King of Uruk, who was consumed by grief and the fear of mortality, (text-colour:magenta)[Siduri ]delivered her ancient counsel, her voice like which from an old temple:
+
+[[Siduri's Counsel#3]] 
+
+
+
+:: Siduri's Counsel#3 {"position":"350,600","size":"100,100"}
+
+'(text-colour:yellow)[Gilgamesh], the life you seek you will never find. When the gods created human, they allotted death to be the share of human, and life they kept in their own hands. Why do you break yourself apart and consume yourself in a foolish journey?'
+
+[[Siduri's Counsel#4]] 
+
+
+
+:: Siduri's Counsel#4 {"position":"350,700","size":"100,100"}
+
+'You should return to Uruk. Fill your belly with good things; night and day, make merry. Embrace your wife and child. For this, too, is the ''destiny of mortals''.'
+
+[[Siduri's Counsel#5]] 
+
+
+:: Siduri's Counsel#5 {"position":"350,800","size":"100,100"}
+
+'What road will you choose?'
+
+''Rejecting wisdom, continuing to pursue eternity''  [[Seeking Uta-napishti#1]]
+
+ ''Listen to (text-colour:magenta)[Siduri], accept mortal fate'' [[Listen to Siduri#1]]
+
+
+
+
+:: The Divine Compact#1 {"position":"1000,1500","size":"100,100"}
+(text-colour:yellow)[Gilgamesh ]pondered briefly and seeing the limits of mortal strength. He knelt at (text-colour:red)[Ishtar]'s feet and forged the covenant, placing the city of Uruk under the Goddess's eternal patronage.
+
+[[The Divine Compact#2]] 
+
+
+:: The Divine Compact#2 {"position":"1000,1600","size":"100,100"}
+(text-colour:red)[Ishtar] accepted (text-colour:yellow)[Gilgamesh]'s fealty, and her divine power immediately infused the walls, making the stones indestructible . She protected Uruk as promised and ensured its endurance for a ''thousand'' years.
+
+[[The Divine Compact#3]] 
+
+
+:: The Divine Compact#3 {"position":"1000,1700","size":"100,100"}
+However, (text-colour:yellow)[Gilgamesh] was once again a pawn of the gods. His every decision had to first meet (text-colour:red)[Ishtar]'s approval. His rule was no longer for his people, but to satisfy the Goddess’s capricious vanity.
+
+[[The Divine Compact#4]] 
+
+
+:: The Divine Compact#4 {"position":"1000,1800","size":"100,100"}
+(text-colour:yellow)[Gilgamesh]'s life ended, and Uruk did indeed flourish for a thousand years after his death. But throughout that long era, the people of Uruk no longer sang songs of their King, they only paid homage to the coldl statue of the Goddess.
+
+[[The Divine Compact#5]] 
+
+
+:: The Divine Compact#5 {"position":"1000,1900","size":"100,100"}
+(text-colour:yellow)[Gilgamesh ]achieved his goal, but his immortality came at the cost of the complete loss of mortal freedom and will. He became a ''tool used by the gods'', and his name was slowly forgotten by history.
+
+THE END
+
+[[Play again]] 
+
+
+:: The Epic's End#1 {"position":"600,625","size":"100,100"}
+(text-colour:yellow)[Gilgamesh] left all fear and caution in the wilderness. He placed the precious (text-colour:#2ac66d)[plant] upon the river stone and sank into the cool water, indulging in a moment of tranquility.
+
+[[The Epic's End#2]] 
+
+
+:: The Epic's End#2 {"position":"600,725","size":"100,100"}
+A snake, smelling the (text-colour:#2ac66d)[plant]'s delightful perfume, rose silently from the water. It swiftly snatched the (text-colour:#2ac66d)[plant], then sloughed its own skin as it departed, gaining the power of ''rejuvenation''.
+
+[[The Epic's End#3]] 
+
+
+:: The Epic's End#3 {"position":"600,825","size":"100,100"}
+When (text-colour:yellow)[Gilgamesh] realized what had happened, it was too late. He sat by the water, weeping like a child who had lost something beloved. He knew the secret of eternity had, once again, slipped completely from ''mortal hands''.
+
+[[The Epic's End#4]] 
+
+
+
+:: The Epic's End#4 {"position":"600,925","size":"100,100"}
+He returned to Uruk, realizing all his efforts were in vain. In the end, he could only point to the magnificent walls of Uruk, finding solace in ''the greatest feat a mortal could achieve''. He ruled the remaining years as a great King, and his life ultimately reached its conclusion.
+
+THE END
+
+[[Play again]] 
+
+
+:: The Final War Song#1 {"position":"150,1375","size":"100,100"}
+(text-colour:yellow)[Gilgamesh]'s eyes regained the ferocity of his divine blood. He hurled the envoy out of Uruk's gate and rallied the weakened guards to march on the other state.
+
+[[The Final War Song#2]] 
+
+
+:: The Final War Song#2 {"position":"150,1475","size":"100,100"}
+He knew his body was soft and no longer the invincible warrior who fought beside (text-colour:grey)[Enkidu], but he could not bear Uruk's humiliation.
+
+[[The Final War Song#3]] 
+
+
+:: The Final War Song#3 {"position":"150,1575","size":"100,100"}
+He once again tasted the frenzy of battle. He slew the general and won a brief moment of freedom for Uruk.
+
+[[The Final War Song#4]] 
+
+
+:: The Final War Song#4 {"position":"150,1675","size":"100,100"}
+However, his mortal body could not withstand the fierce exertion. His heart stopped beating from exhaustion and mortal wounds soon after returning within sight of the Uruk walls.
+
+[[The Final War Song#5]]
+
+
+:: The Final War Song#5 {"position":"150,1775","size":"100,100"}
+He did not seek eternit or  being drown in lasting pleasure. As a mortal, he chose battle and death at his most glorious moment. The people of Uruk sang war hymns at his tomb and celebrating the brief, burning ''mortal glory'' of their King.
+
+THE END
+
+[[Play ag
